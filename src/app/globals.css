@@ -5,7 +5,7 @@
   --foreground: #171717;
 }
 
-@theme inline {
+:root {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
@@ -23,4 +23,21 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@import "tailwindcss/preflight";
+
+@layer components {
+  .chart-container {
+    background-color: #fff;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    padding: 1rem;
+  }
+  
+  .metric-card {
+    background: linear-gradient(to right, #eff6ff, #eef2ff);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+  }
 }
